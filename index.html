@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>دليل القاهرة للكونسييرج | Cairo Concierge Guide</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-cream: #FAF8F4;
+      --ink-plum: #1E1B2E;
+      --accent-lime: #D9F99D;
+      --mint-soft: #DCFCE7;
+    }
+    body {
+      background-color: var(--bg-cream);
+      color: var(--ink-plum);
+      font-family: 'Cairo', 'Inter', system-ui, sans-serif;
+    }
+    html[lang="en"] body {
+      font-family: 'Inter', 'Cairo', system-ui, sans-serif;
+    }
+    html[lang="en"] .font-editorial {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+    html[lang="ar"] .font-editorial {
+      font-family: 'Cairo', system-ui, sans-serif;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-[#D9F99D] selection:text-[#1E1B2E]">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 bg-[#FAF8F4]/95 backdrop-blur border-b border-[#1E1B2E]/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-[#1E1B2E] text-[#D9F99D] flex items-center justify-center shrink-0 shadow-sm">
+          <i data-lucide="compass" class="w-5 h-5"></i>
+        </div>
+        <div class="truncate">
+          <span id="brand-title" class="font-bold text-sm sm:text-base tracking-tight block truncate">دليل القاهرة للكونسييرج</span>
+        </div>
+      </div>
+
+      <nav class="flex items-center gap-2 sm:gap-4 shrink-0">
+        <a href="#explore-section" id="nav-explore" class="hidden sm:inline-block text-sm font-semibold border-b-2 border-[#1E1B2E] pb-0.5">استكشف</a>
+        <span id="badge-private" class="hidden md:inline-flex items-center gap-1.5 text-xs font-medium px-2.5 py-1 rounded-full bg-[#1E1B2E]/5 text-[#1E1B2E]/80">
+          <i data-lucide="lock" class="w-3.5 h-3.5"></i>
+          <span id="badge-private-text">تحديث يومي تلقائي</span>
+        </span>
+        <button id="lang-toggle-top" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-[#1E1B2E] text-white hover:bg-[#2E2945] transition cursor-pointer">
+          <i data-lucide="languages" class="w-4 h-4"></i>
+          <span id="lang-toggle-label">English</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
+
+    <!-- Hero Card -->
+    <section class="relative rounded-3xl overflow-hidden shadow-lg bg-[#0F2A24] text-white">
+      <img src="./assets/hero.jpg"
+           alt="Cairo Hotel Facade"
+           class="absolute inset-0 w-full h-full object-cover object-center opacity-55" />
+      <div class="absolute inset-0 bg-gradient-to-t from-[#0D231E] via-[#0D231E]/75 to-[#0D231E]/35"></div>
+
+      <div class="relative z-10 p-6 sm:p-10 md:p-12 max-w-3xl space-y-4">
+        <p id="hero-eyebrow" class="text-xs sm:text-sm font-bold tracking-widest uppercase text-[#D9F99D]">ديسمبر 2026 • مدينة نصر والقاهرة</p>
+        <h1 class="font-editorial text-3xl sm:text-5xl font-extrabold leading-tight">
+          <span id="hero-title">دليل القاهرة للكونسييرج</span><span class="text-[#D9F99D]">.</span>
+        </h1>
+        <p id="hero-subtitle" class="text-sm sm:text-base text-white/85 leading-relaxed max-w-xl">
+          اكتشف أحدث الحفلات المؤكدة، عروض السينما، المطاعم، المعالم السياحية، والمستشفيات والصيدليات القريبة مع إخفاء تلقائي للفعاليات المنتهية.
+        </p>
+
+        <div class="pt-2 flex flex-wrap gap-2.5">
+          <button type="button" data-quick-cat="all" class="quick-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-[#D9F99D] text-[#1E1B2E] hover:bg-[#bef264] transition cursor-pointer">
+            استكشف الدليل
+          </button>
+          <button type="button" data-quick-cat="dining" class="quick-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white/15 backdrop-blur hover:bg-white/25 text-white border border-white/20 transition cursor-pointer">
+            مطاعم وكافيهات
+          </button>
+          <button type="button" data-quick-cat="hospitals" class="quick-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white/15 backdrop-blur hover:bg-white/25 text-white border border-white/20 transition cursor-pointer">
+            مستشفيات قريبة
+          </button>
+          <button type="button" data-quick-cat="cinema" class="quick-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white/15 backdrop-blur hover:bg-white/25 text-white border border-white/20 transition cursor-pointer">
+            أفلام السينما
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Daily Concierge Report Accordion -->
+    <section class="rounded-2xl bg-white border border-[#1E1B2E]/10 shadow-sm overflow-hidden">
+      <button id="report-toggle" type="button" aria-expanded="false" class="w-full px-5 py-4 flex flex-wrap items-center justify-between gap-3 text-start hover:bg-[#FAF8F4]/70 transition cursor-pointer">
+        <div class="flex items-center gap-3">
+          <span class="w-9 h-9 rounded-xl bg-[#DCFCE7] text-[#14532D] flex items-center justify-center shrink-0">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+          </span>
+          <div>
+            <h2 id="report-title" class="font-bold text-sm sm:text-base">تقرير الكونسييرج اليومي</h2>
+            <p id="report-meta" class="text-xs text-[#1E1B2E]/65">آخر مراجعة وتحديث: 3 ديسمبر 2026، 08:49 صباحاً</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#1E1B2E]">
+          <span id="report-btn-text">اعرض أحدث الترشيحات</span>
+          <i id="report-chevron" data-lucide="chevron-down" class="w-4 h-4 transition-transform duration-200"></i>
+        </div>
+      </button>
+      <div id="report-panel" class="hidden border-t border-[#1E1B2E]/10 px-5 py-4 bg-[#FAF8F4]/60">
+        <div id="report-grid" class="grid grid-cols-1 md:grid-cols-3 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- Explore Header + Weather Widget -->
+    <section id="explore-section" class="space-y-4">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div>
+          <h2 id="explore-title" class="font-editorial text-2xl sm:text-3xl font-bold">استكشف الدليل</h2>
+          <p id="auto-expire-banner" class="text-xs sm:text-sm text-[#1E1B2E]/70 mt-1 flex items-center gap-1.5">
+            <i data-lucide="clock" class="w-4 h-4 text-emerald-700 shrink-0"></i>
+            <span id="auto-expire-text"></span>
+          </p>
+        </div>
+
+        <!-- Weather Box -->
+        <div class="rounded-2xl bg-[#DCFCE7] border border-emerald-900/10 px-4 py-3 flex items-center gap-3.5 shrink-0">
+          <div class="w-10 h-10 rounded-xl bg-white/80 text-emerald-800 flex items-center justify-center shrink-0">
+            <i data-lucide="sun" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span id="weather-loc" class="text-xs font-bold text-emerald-950">طقس مدينة نصر</span>
+              <span id="weather-temp" class="text-sm font-extrabold text-emerald-900">--°C</span>
+            </div>
+            <p id="weather-desc" class="text-xs text-emerald-900/80">جاري تحميل الطقس...</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category Tabs -->
+      <div id="category-tabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+
+      <!-- Context-Aware Filter Bar -->
+      <div class="rounded-2xl bg-white border border-[#1E1B2E]/10 p-4 shadow-sm space-y-3">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <div class="relative">
+            <i data-lucide="search" class="w-4 h-4 text-[#1E1B2E]/45 absolute top-1/2 -translate-y-1/2 start-3.5"></i>
+            <input id="search-input" type="text" placeholder="ابحث عن فعالية، مطعم، مستشفى..."
+                   class="w-full ps-10 pe-3 py-2.5 rounded-xl bg-[#FAF8F4] border border-[#1E1B2E]/15 text-sm focus:outline-none focus:ring-2 focus:ring-[#1E1B2E]/25" />
+          </div>
+
+          <select id="date-filter" class="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F4] border border-[#1E1B2E]/15 text-sm focus:outline-none focus:ring-2 focus:ring-[#1E1B2E]/25">
+            <option value="all">كل التواريخ</option>
+            <option value="today">اليوم / يومياً</option>
+            <option value="upcoming">القادمة قريباً</option>
+          </select>
+
+          <select id="status-filter" class="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F4] border border-[#1E1B2E]/15 text-sm focus:outline-none focus:ring-2 focus:ring-[#1E1B2E]/25">
+            <option value="all">كل الحالات</option>
+            <option value="confirmed">مؤكدة (Confirmed)</option>
+            <option value="verify">تحتاج مراجعة</option>
+          </select>
+
+          <div class="flex items-center gap-2">
+            <label class="flex-1 inline-flex items-center gap-2 px-3 py-2.5 rounded-xl bg-[#FAF8F4] border border-[#1E1B2E]/15 text-xs font-semibold cursor-pointer select-none">
+              <input id="show-expired-toggle" type="checkbox" class="rounded text-[#1E1B2E] focus:ring-0" />
+              <span id="show-expired-label">عرض المنتهي</span>
+            </label>
+            <button id="reset-filters" type="button" class="px-3.5 py-2.5 rounded-xl bg-[#1E1B2E]/5 hover:bg-[#1E1B2E]/10 text-xs font-bold transition cursor-pointer">
+              إعادة ضبط
+            </button>
+          </div>
+        </div>
+
+        <!-- Cinema Quick Box (Contextual) -->
+        <div id="cinema-context-bar" class="hidden rounded-xl bg-[#1E1B2E] text-white p-3.5 flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="clapperboard" class="w-5 h-5 text-[#D9F99D] shrink-0"></i>
+            <div>
+              <p id="cinema-box-title" class="text-xs sm:text-sm font-bold">سينما سيتي ستارز — الدور الخامس</p>
+              <p id="cinema-box-sub" class="text-xs text-white/75">شارع عمر بن الخطاب، مدينة نصر • تليفون: 0224802014</p>
+            </div>
+          </div>
+          <a href="https://scenenow.com/Cinema/City-Stars-Cinema" target="_blank" rel="noopener noreferrer"
+             class="px-3.5 py-1.5 rounded-full bg-[#D9F99D] text-[#1E1B2E] text-xs font-bold hover:bg-[#bef264] transition">
+            <span id="cinema-box-cta">مواعيد العروض</span>
+          </a>
+        </div>
+
+        <!-- Pharmacy 24h Filter (Contextual) -->
+        <div id="pharmacy-context-bar" class="hidden rounded-xl bg-amber-50 border border-amber-200 p-3 flex flex-wrap items-center justify-between gap-3">
+          <label class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-amber-950 cursor-pointer">
+            <input id="pharmacy-24h-toggle" type="checkbox" class="rounded text-amber-700 focus:ring-0" />
+            <span id="pharmacy-24h-label">صيدليات تعمل 24 ساعة يومياً فقط</span>
+          </label>
+          <span id="pharmacy-note" class="text-xs text-amber-900/80">يُفضّل الاتصال بالخط الساخن للتأكد من توفر الدواء قبل التحرك.</span>
+        </div>
+      </div>
+
+      <!-- Cards Grid -->
+      <div id="cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+
+      <!-- Empty State -->
+      <div id="empty-state" class="hidden rounded-2xl bg-white border border-[#1E1B2E]/10 p-10 text-center space-y-3">
+        <div class="w-12 h-12 rounded-2xl bg-[#1E1B2E]/5 mx-auto flex items-center justify-center text-[#1E1B2E]/60">
+          <i data-lucide="search-x" class="w-6 h-6"></i>
+        </div>
+        <h3 id="empty-title" class="font-bold text-base">لا توجد نتائج مطابقة</h3>
+        <p id="empty-desc" class="text-sm text-[#1E1B2E]/65">جرّب تغيير كلمة البحث أو إعادة ضبط الفلاتر.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-12 border-t border-[#1E1B2E]/10 bg-white/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-wrap items-center justify-between gap-4 text-xs sm:text-sm text-[#1E1B2E]/75">
+      <div class="flex items-center gap-2.5">
+        <span class="w-7 h-7 rounded-lg bg-[#1E1B2E] text-[#D9F99D] flex items-center justify-center">
+          <i data-lucide="compass" class="w-4 h-4"></i>
+        </span>
+        <span id="footer-copy" class="font-semibold">دليل القاهرة للكونسييرج • تحديث يومي تلقائي</span>
+      </div>
+      <button id="lang-toggle-bottom" type="button" class="px-3 py-1.5 rounded-full border border-[#1E1B2E]/20 font-semibold hover:bg-[#1E1B2E] hover:text-white transition cursor-pointer">
+        English
+      </button>
+    </div>
+  </footer>
+
+  <!-- Details Modal -->
+  <div id="details-modal" class="hidden fixed inset-0 z-50 bg-black/55 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-[#FAF8F4] text-[#1E1B2E] rounded-3xl max-w-xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-[#1E1B2E]/15">
+      <div class="relative">
+        <div id="modal-media" class="w-full aspect-[16/10] bg-[#1E1B2E] overflow-hidden rounded-t-3xl"></div>
+        <button id="modal-close" type="button" aria-label="Close" class="absolute top-3 end-3 w-9 h-9 rounded-full bg-white/90 text-[#1E1B2E] flex items-center justify-center shadow hover:bg-white transition cursor-pointer">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-6 space-y-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span id="modal-cat-badge" class="text-xs font-bold px-2.5 py-1 rounded-full bg-[#1E1B2E]/10"></span>
+          <span id="modal-status-badge" class="text-xs font-bold px-2.5 py-1 rounded-full"></span>
+        </div>
+        <h3 id="modal-title" class="font-editorial text-2xl font-bold leading-snug"></h3>
+        <div class="rounded-2xl bg-white border border-[#1E1B2E]/10 p-4 space-y-2 text-xs sm:text-sm">
+          <div class="flex items-start gap-2.5">
+            <i data-lucide="calendar" class="w-4 h-4 mt-0.5 text-[#1E1B2E]/60 shrink-0"></i>
+            <span id="modal-date"></span>
+          </div>
+          <div class="flex items-start gap-2.5">
+            <i data-lucide="map-pin" class="w-4 h-4 mt-0.5 text-[#1E1B2E]/60 shrink-0"></i>
+            <span id="modal-location"></span>
+          </div>
+          <div id="modal-source-row" class="flex items-start gap-2.5">
+            <i data-lucide="link" class="w-4 h-4 mt-0.5 text-[#1E1B2E]/60 shrink-0"></i>
+            <span id="modal-source-text"></span>
+          </div>
+        </div>
+        <p id="modal-desc" class="text-sm leading-relaxed text-[#1E1B2E]/85"></p>
+        <div class="pt-2 flex flex-wrap gap-2.5">
+          <a id="modal-action-link" href="#" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#1E1B2E] text-white text-sm font-bold hover:bg-[#2E2945] transition">
+            <span id="modal-action-text">فتح المصدر / الحجز</span>
+            <i data-lucide="external-link" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Grounded Cairo December 2026 dataset + 1 expired sample to demonstrate auto-expiration
+    const LISTINGS = [
+      {
+        id: 'amr-diab-manara',
+        category: 'concerts',
+        status: 'confirmed',
+        isDaily: false,
+        is24h: false,
+        startDate: '2026-12-03T17:30:00+02:00',
+        endDate: '2026-12-03T23:59:00+02:00',
+        image: './assets/concerts.jpg',
+        url: 'https://amrdiab.net/event/amr-diab-in-cairo-8/',
+        ar: {
+          title: 'حفل عمرو دياب في المنارة',
+          dateLabel: 'الخميس 3 ديسمبر 2026 • 5:30 مساءً',
+          location: 'ساحة المنارة أرينا، التجمع / محور المشير',
+          desc: 'حفل غنائي مباشر للنجم عمرو دياب في القاهرة. التذاكر متاحة بدءاً من 1,100 جنيه مصري.',
+          cta: 'حجز التذاكر',
+          sourceLabel: 'الموقع الرسمي لعمرو دياب'
+        },
+        en: {
+          title: 'Amr Diab Live in Cairo',
+          dateLabel: 'Thu, 3 Dec 2026 • 5:30 PM',
+          location: 'Al Manara Arena, Cairo',
+          desc: 'Live concert by Amr Diab at Al Manara Arena. Tickets available starting from EGP 1,100.',
+          cta: 'Book tickets',
+          sourceLabel: 'Official Amr Diab Events'
+        }
+      },
+      {
+        id: 'symphonic-gem',
+        category: 'concerts',
+        status: 'confirmed',
+        isDaily: false,
+        is24h: false,
+        startDate: '2026-12-11T21:00:00+02:00',
+        endDate: '2026-12-11T23:30:00+02:00',
+        image: './assets/landmarks.jpg',
+        url: 'https://calendar.scoopempire.com/events/cairo/the-greatest-hits-symphonic-at-the-grand-egyptian-museum/',
+        ar: {
+          title: 'أمسية أعظم الأغاني السيمفونية بالمتحف الكبير',
+          dateLabel: 'الجمعة 11 ديسمبر 2026 • 9:00 – 11:30 مساءً',
+          location: 'المتحف المصري الكبير، ميدان الرماية، الجيزة',
+          desc: 'حفل سيمفوني يضم أشهر أغاني السينما والمسرحيات الموسيقية بمشاركة شيرين أحمد وجالا الحديدي وقيادة المايسترو نادر عباسي.',
+          cta: 'تفاصيل التذاكر',
+          sourceLabel: 'Scoop Calendar Cairo'
+        },
+        en: {
+          title: 'The Greatest Hits Symphonic',
+          dateLabel: 'Fri, 11 Dec 2026 • 9:00 PM – 11:30 PM',
+          location: 'The Grand Egyptian Museum, Giza',
+          desc: 'Symphonic concert celebrating cinema & musical classics featuring Shereen Ahmed, Gala El Hadidi, and conductor Nader Abbassi.',
+          cta: 'Get tickets',
+          sourceLabel: 'Scoop Calendar Cairo'
+        }
+      },
+      {
+        id: 'citystars-cinema',
+        category: 'cinema',
+        status: 'confirmed',
+        isDaily: true,
+        is24h: false,
+        startDate: '2026-12-01T10:00:00+02:00',
+        endDate: '2026-12-31T23:59:00+02:00',
+        image: '',
+        url: 'https://scenenow.com/Cinema/City-Stars-Cinema',
+        ar: {
+          title: 'سينما سيتي ستارز (مول سيتي ستارز)',
+          dateLabel: 'حفلات يومية مستمرة',
+          location: 'شارع عمر بن الخطاب، الدور الخامس، مدينة نصر • 0224802014',
+          desc: 'عروض يومية لأحدث الأفلام العربية والأجنبية داخل مول سيتي ستارز، مع قاعات VIP وDiamond D-Box.',
+          cta: 'جدول الأفلام',
+          sourceLabel: 'SceneNow Cinema Guide'
+        },
+        en: {
+          title: 'City Stars Cinema',
+          dateLabel: 'Daily showtimes',
+          location: 'City Stars Mall, 5th Floor, Nasr City • 0224802014',
+          desc: 'Daily screenings for the latest Arabic and international releases inside City Stars Mall.',
+          cta: 'Showtimes',
+          sourceLabel: 'SceneNow Cinema Guide'
+        }
+      },
+      {
+        id: 'gem-pyramids',
+        category: 'landmarks',
+        status: 'confirmed',
+        isDaily: true,
+        is24h: false,
+        startDate: '2026-12-01T09:00:00+02:00',
+        endDate: '2027-01-31T20:00:00+02:00',
+        image: './assets/landmarks.jpg',
+        url: 'https://calendar.scoopempire.com/events/cairo/the-greatest-hits-symphonic-at-the-grand-egyptian-museum/',
+        ar: {
+          title: 'المتحف المصري الكبير ومنطقة الأهرامات',
+          dateLabel: 'مفتوح يومياً للزيارة',
+          location: 'ميدان الرماية، طريق القاهرة الإسكندرية الصحراوي، الجيزة',
+          desc: 'أكبر صرح أثري للحضارة المصرية القديمة على مقربة من هضبة أهرامات الجيزة، مع ساحات خارجية وفعاليات مسائية.',
+          cta: 'عرض الموقع',
+          sourceLabel: 'دليل مزارات الجيزة'
+        },
+        en: {
+          title: 'Grand Egyptian Museum & Pyramids',
+          dateLabel: 'Open daily',
+          location: 'El Remayah Square, Giza',
+          desc: 'Monumental museum overlooking the Giza Plateau, hosting permanent galleries and evening cultural programs.',
+          cta: 'View venue',
+          sourceLabel: 'Giza Cultural Guide'
+        }
+      },
+      {
+        id: 'citystars-dining',
+        category: 'dining',
+        status: 'confirmed',
+        isDaily: true,
+        is24h: false,
+        startDate: '2026-12-01T09:00:00+02:00',
+        endDate: '2027-01-31T23:59:00+02:00',
+        image: './assets/dining.jpg',
+        url: 'https://yellowpages.com.eg/en/profile/citystars/44253',
+        ar: {
+          title: 'منطقة المطاعم والكافيهات — سيتي ستارز',
+          dateLabel: 'مفتوح يومياً حتى منتصف الليل',
+          location: '2 شارع عمر بن الخطاب، مساكن المهندسين، مدينة نصر • 224800800',
+          desc: 'مجموعة متنوعة من المطاعم العالمية والمصرية والكافيهات الهادئة على مسافة خطوات من الفندق.',
+          cta: 'التفاصيل والاتجاهات',
+          sourceLabel: 'Egypt Yellow Pages'
+        },
+        en: {
+          title: 'Citystars Dining & Cafes',
+          dateLabel: 'Open daily until midnight',
+          location: '2 Omar Ibn El Khattab St., Nasr City • 224800800',
+          desc: 'Wide selection of international restaurants, Egyptian cuisine, and evening cafe terraces steps from the hotel.',
+          cta: 'Directions & info',
+          sourceLabel: 'Egypt Yellow Pages'
+        }
+      },
+      {
+        id: 'dar-al-fouad',
+        category: 'hospitals',
+        status: 'confirmed',
+        isDaily: true,
+        is24h: true,
+        startDate: '2026-12-01T00:00:00+02:00',
+        endDate: '2027-12-31T23:59:00+02:00',
+        image: '',
+        url: 'https://daralfouadnasrcity.alameda-hc.com/ar/',
+        ar: {
+          title: 'مستشفى دار الفؤاد — مدينة نصر',
+          dateLabel: 'طوارئ 24 ساعة يومياً',
+          location: 'تقاطع طريق النصر مع شارع يوسف عباس، مدينة نصر • 16370',
+          desc: 'مستشفى متكامل يضم أقسام الطوارئ، القلب، العظام، والجراحة العامة على بُعد دقائق بالسيارة.',
+          cta: 'الموقع الرسمي',
+          sourceLabel: 'دار الفؤاد مدينة نصر'
+        },
+        en: {
+          title: 'Dar Al Fouad Hospital — Nasr City',
+          dateLabel: '24/7 Emergency & Clinics',
+          location: 'El Nasr Rd & Youssef Abbas St., Nasr City • 16370',
+          desc: 'Full-service hospital offering 24/7 emergency care, cardiology, orthopedics, and general surgery nearby.',
+          cta: 'Official site',
+          sourceLabel: 'Dar Al Fouad Nasr City'
+        }
+      },
+      {
+        id: 'air-force-hospital',
+        category: 'hospitals',
+        status: 'verify',
+        isDaily: true,
+        is24h: true,
+        startDate: '2026-12-01T00:00:00+02:00',
+        endDate: '2027-12-31T23:59:00+02:00',
+        image: '',
+        url: 'http://www.airforcesh.org.eg/AfshEN/',
+        ar: {
+          title: 'المستشفى الجوي التخصصي',
+          dateLabel: 'طوارئ 24 ساعة • يُفضّل الاتصال للحجز',
+          location: 'القاهرة الجديدة / محور التسعين • الخط الساخن: 19448',
+          desc: 'مستشفى تخصصي متطور للعيادات الخارجية والطوارئ. يُنصح بالاتصال مسبقاً لتأكيد مواعيد العيادات.',
+          cta: 'بيانات المستشفى',
+          sourceLabel: 'Air Force Specialized Hospital'
+        },
+        en: {
+          title: 'Air Force Specialized Hospital',
+          dateLabel: '24/7 Emergency • Verify clinic hours',
+          location: 'New Cairo • Hotline: 19448',
+          desc: 'Specialized medical center for clinics and emergency care. Call ahead to confirm outpatient schedules.',
+          cta: 'Hospital info',
+          sourceLabel: 'Air Force Specialized Hospital'
+        }
+      },
+      {
+        id: 'seif-pharmacy',
+        category: 'pharmacies',
+        status: 'confirmed',
+        isDaily: true,
+        is24h: true,
+        startDate: '2026-12-01T00:00:00+02:00',
+        endDate: '2027-12-31T23:59:00+02:00',
+        image: '',
+        url: 'https://yellowpages.com.eg/en/profile/seif-pharmacies/239772',
+        ar: {
+          title: 'صيدليات سيف — مكرم عبيد',
+          dateLabel: 'مفتوح 24 ساعة يومياً',
+          location: '1 شارع مكرم عبيد تقاطع طريق النصر، المنطقة السادسة، مدينة نصر',
+          desc: 'فرع رئيسي يعمل على مدار الساعة طوال أيام الأسبوع للأدوية ومستلزمات الطوارئ.',
+          cta: 'تفاصيل الفرع',
+          sourceLabel: 'Egypt Yellow Pages'
+        },
+        en: {
+          title: 'Seif Pharmacies — Makram Ebaid',
+          dateLabel: 'Open 24 hours daily',
+          location: '1 Makram Ebaid St., Intersection of El Nasr Rd., Nasr City',
+          desc: '24-hour branch in Nasr City for prescriptions and urgent care essentials.',
+          cta: 'Branch info',
+          sourceLabel: 'Egypt Yellow Pages'
+        }
+      },
+      {
+        id: 'ezaby-citystars',
+        category: 'pharmacies',
+        status: 'confirmed',
+        isDaily: true,
+        is24h: false,
+        startDate: '2026-12-01T10:00:00+02:00',
+        endDate: '2027-12-31T23:59:00+02:00',
+        image: '',
+        url: 'https://hayahcc.com/en/branches/455-el-ezaby-pharmacy-nasr-city-branch-4',
+        ar: {
+          title: 'صيدلية العزبي — سيتي ستارز',
+          dateLabel: 'مواعيد عمل المول • الخط الساخن 19600',
+          location: 'مول سيتي ستارز، محل A، شارع عمر بن الخطاب، مدينة نصر',
+          desc: 'أقرب فرع داخل مول سيتي ستارز مباشرة بجوار الفندق.',
+          cta: 'بيانات الفرع',
+          sourceLabel: 'دليل الفروع الطبية'
+        },
+        en: {
+          title: 'El Ezaby Pharmacy — Citystars',
+          dateLabel: 'Mall hours • Hotline 19600',
+          location: 'Citystars Mall, Shop A, Omar Ibn El-Khattab, Nasr City',
+          desc: 'Closest pharmacy branch directly inside Citystars Mall.',
+          cta: 'Branch info',
+          sourceLabel: 'Medical Branch Directory'
+        }
+      },
+      {
+        id: 'expired-sample-dec1',
+        category: 'concerts',
+        status: 'confirmed',
+        isDaily: false,
+        is24h: false,
+        startDate: '2026-12-01T19:00:00+02:00',
+        endDate: '2026-12-01T22:00:00+02:00',
+        image: './assets/concerts.jpg',
+        url: 'https://calendar.scoopempire.com/events/cairo/the-greatest-hits-symphonic-at-the-grand-egyptian-museum/',
+        ar: {
+          title: 'أمسية موسيقية (مثال فعالية منتهية — 1 ديسمبر)',
+          dateLabel: 'الثلاثاء 1 ديسمبر 2026 • انتهت',
+          location: 'وسط البلد، القاهرة',
+          desc: 'عنصر تجريبي يوضح كيف يقوم النظام الأوتوماتيكي بإخفاء الفعاليات المنتهية تلقائياً بمجرد مرور تاريخها.',
+          cta: 'عرض الأرشيف',
+          sourceLabel: 'أرشيف الفعاليات'
+        },
+        en: {
+          title: 'Evening Music Showcase (Expired Sample — 1 Dec)',
+          dateLabel: 'Tue, 1 Dec 2026 • Ended',
+          location: 'Downtown Cairo',
+          desc: 'Sample item demonstrating automatic hiding once an event endDate passes.',
+          cta: 'View archive',
+          sourceLabel: 'Events Archive'
+        }
+      }
+    ];
+
+    const CATEGORY_META = {
+      all: { icon: 'layout-grid', color: 'from-[#1E1B2E] to-[#312B4B]', ar: 'الكل', en: 'All' },
+      concerts: { icon: 'music', color: 'from-[#3B1D5E] to-[#1E1B2E]', ar: 'حفلات وترفيه', en: 'Concerts' },
+      cinema: { icon: 'clapperboard', color: 'from-[#1E293B] to-[#0F172A]', ar: 'أفلام السينما', en: 'Cinema' },
+      landmarks: { icon: 'landmark', color: 'from-[#7C2D12] to-[#431407]', ar: 'معالم ومتاحف', en: 'Landmarks' },
+      dining: { icon: 'utensils', color: 'from-[#14532D] to-[#064E3B]', ar: 'مطاعم وكافيهات', en: 'Dining' },
+      hospitals: { icon: 'heart-pulse', color: 'from-[#881337] to-[#4C0519]', ar: 'مستشفيات قريبة', en: 'Hospitals' },
+      pharmacies: { icon: 'pill', color: 'from-[#0F766E] to-[#134E4A]', ar: 'صيدليات حول الفندق', en: 'Pharmacies' }
+    };
+
+    const I18N = {
+      ar: {
+        brand: 'دليل القاهرة للكونسييرج',
+        exploreNav: 'استكشف',
+        privateBadge: 'تحديث يومي تلقائي',
+        langBtn: 'English',
+        eyebrow: 'ديسمبر 2026 • مدينة نصر والقاهرة',
+        heroTitle: 'دليل القاهرة للكونسييرج',
+        heroSub: 'اكتشف أحدث الحفلات المؤكدة، عروض السينما، المطاعم، المعالم السياحية، والمستشفيات والصيدليات القريبة مع إخفاء تلقائي للفعاليات المنتهية.',
+        quickAll: 'استكشف الدليل',
+        quickDining: 'مطاعم وكافيهات',
+        quickHosp: 'مستشفيات قريبة',
+        quickCinema: 'أفلام السينما',
+        reportTitle: 'تقرير الكونسييرج اليومي',
+        reportMeta: 'آخر مراجعة وتحديث: 3 ديسمبر 2026، 08:49 صباحاً',
+        reportOpen: 'اعرض أحدث الترشيحات',
+        reportClose: 'إخفاء الترشيحات',
+        exploreTitle: 'استكشف الدليل',
+        weatherLoc: 'طقس مدينة نصر',
+        searchPh: 'ابحث عن فعالية، مطعم، مستشفى...',
+        dateAll: 'كل التواريخ',
+        dateToday: 'اليوم / يومياً',
+        dateUpcoming: 'القادمة قريباً',
+        statusAll: 'كل الحالات',
+        statusConfirmed: 'مؤكدة',
+        statusVerify: 'تحتاج مراجعة',
+        showExpired: 'عرض المنتهي',
+        reset: 'إعادة ضبط',
+        cinemaTitle: 'سينما سيتي ستارز — الدور الخامس',
+        cinemaSub: 'شارع عمر بن الخطاب، مدينة نصر • تليفون: 0224802014',
+        cinemaCta: 'مواعيد العروض',
+        pharm24: 'صيدليات تعمل 24 ساعة يومياً فقط',
+        pharmNote: 'يُفضّل الاتصال بالخط الساخن للتأكد من توفر الدواء قبل التحرك.',
+        emptyTitle: 'لا توجد نتائج مطابقة',
+        emptyDesc: 'جرّب تغيير كلمة البحث أو إعادة ضبط الفلاتر.',
+        footerCopy: 'دليل القاهرة للكونسييرج • تحديث يومي تلقائي',
+        viewDetails: 'التفاصيل',
+        confirmedBadge: 'مؤكد',
+        verifyBadge: 'يحتاج مراجعة',
+        expiredBadge: 'منتهية',
+        modalAction: 'فتح المصدر / الحجز',
+        sourcePrefix: 'المصدر: ',
+        autoHideMsg: (active, expired) => `يعرض ${active} عنصر نشط الآن • تم إخفاء ${expired} فعالية منتهية تلقائياً`,
+        rainProb: (p) => `احتمال أمطار ${p}%`
+      },
+      en: {
+        brand: 'Cairo Concierge Guide',
+        exploreNav: 'Explore',
+        privateBadge: 'Daily auto-updated',
+        langBtn: 'العربية',
+        eyebrow: 'DECEMBER 2026 • NASR CITY & CAIRO',
+        heroTitle: 'Cairo Concierge Guide',
+        heroSub: 'Find verified concerts, cinema showtimes, dining spots, landmarks, and nearby hospitals & pharmacies — with automatic hiding of expired events.',
+        quickAll: 'Explore the guide',
+        quickDining: 'Local food',
+        quickHosp: 'Nearby hospitals',
+        quickCinema: 'Now showing',
+        reportTitle: 'Daily concierge report',
+        reportMeta: 'Last automated check: 3 Dec 2026, 08:49 AM',
+        reportOpen: 'See the latest listings',
+        reportClose: 'Hide listings',
+        exploreTitle: 'Explore listings',
+        weatherLoc: 'Nasr City weather',
+        searchPh: 'Search events, dining, hospitals...',
+        dateAll: 'All dates',
+        dateToday: 'Today / Daily',
+        dateUpcoming: 'Upcoming',
+        statusAll: 'Any status',
+        statusConfirmed: 'Confirmed',
+        statusVerify: 'Needs verification',
+        showExpired: 'Show expired',
+        reset: 'Reset',
+        cinemaTitle: 'Citystars Cinema — 5th Floor',
+        cinemaSub: 'Omar Ibn El-Khattab St., Nasr City • Phone: 0224802014',
+        cinemaCta: 'Showtimes',
+        pharm24: '24 hours daily only',
+        pharmNote: 'Call the hotline to confirm availability before heading out.',
+        emptyTitle: 'No matching listings',
+        emptyDesc: 'Try adjusting your search query or resetting filters.',
+        footerCopy: 'Cairo Concierge Guide • Daily Auto-Update',
+        viewDetails: 'View details',
+        confirmedBadge: 'Confirmed',
+        verifyBadge: 'Needs verification',
+        expiredBadge: 'Expired',
+        modalAction: 'Open source / book',
+        sourcePrefix: 'Source: ',
+        autoHideMsg: (active, expired) => `Showing ${active} active listings • ${expired} expired event automatically hidden`,
+        rainProb: (p) => `${p}% rain chance`
+      }
+    };
+
+    const state = {
+      lang: 'ar',
+      category: 'all',
+      search: '',
+      dateFilter: 'all',
+      statusFilter: 'all',
+      showExpired: false,
+      only24h: false,
+      reportOpen: false,
+      weather: { temp: null, rain: 0, ok: false }
+    };
+
+    function isExpired(item) {
+      return new Date(item.endDate).getTime() < Date.now();
+    }
+
+    function setLanguage(lang) {
+      state.lang = lang;
+      const html = document.documentElement;
+      html.lang = lang;
+      html.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      try { localStorage.setItem('cairo_guide_lang', lang); } catch (_) {}
+      renderAll();
+    }
+
+    function renderStaticText() {
+      const t = I18N[state.lang];
+      document.getElementById('brand-title').textContent = t.brand;
+      document.getElementById('nav-explore').textContent = t.exploreNav;
+      document.getElementById('badge-private-text').textContent = t.privateBadge;
+      document.getElementById('lang-toggle-label').textContent = t.langBtn;
+      document.getElementById('lang-toggle-bottom').textContent = t.langBtn;
+      document.getElementById('hero-eyebrow').textContent = t.eyebrow;
+      document.getElementById('hero-title').textContent = t.heroTitle;
+      document.getElementById('hero-subtitle').textContent = t.heroSub;
+
+      const quickMap = { all: t.quickAll, dining: t.quickDining, hospitals: t.quickHosp, cinema: t.quickCinema };
+      document.querySelectorAll('.quick-btn').forEach(btn => {
+        btn.textContent = quickMap[btn.dataset.quickCat] || '';
+      });
+
+      document.getElementById('report-title').textContent = t.reportTitle;
+      document.getElementById('report-meta').textContent = t.reportMeta;
+      document.getElementById('report-btn-text').textContent = state.reportOpen ? t.reportClose : t.reportOpen;
+      document.getElementById('explore-title').textContent = t.exploreTitle;
+      document.getElementById('weather-loc').textContent = t.weatherLoc;
+      document.getElementById('search-input').placeholder = t.searchPh;
+
+      const df = document.getElementById('date-filter');
+      df.options[0].text = t.dateAll;
+      df.options[1].text = t.dateToday;
+      df.options[2].text = t.dateUpcoming;
+
+      const sf = document.getElementById('status-filter');
+      sf.options[0].text = t.statusAll;
+      sf.options[1].text = t.statusConfirmed;
+      sf.options[2].text = t.statusVerify;
+
+      document.getElementById('show-expired-label').textContent = t.showExpired;
+      document.getElementById('reset-filters').textContent = t.reset;
+      document.getElementById('cinema-box-title').textContent = t.cinemaTitle;
+      document.getElementById('cinema-box-sub').textContent = t.cinemaSub;
+      document.getElementById('cinema-box-cta').textContent = t.cinemaCta;
+      document.getElementById('pharmacy-24h-label').textContent = t.pharm24;
+      document.getElementById('pharmacy-note').textContent = t.pharmNote;
+      document.getElementById('empty-title').textContent = t.emptyTitle;
+      document.getElementById('empty-desc').textContent = t.emptyDesc;
+      document.getElementById('footer-copy').textContent = t.footerCopy;
+      renderWeather();
+    }
+
+    function renderWeather() {
+      const t = I18N[state.lang];
+      const tempEl = document.getElementById('weather-temp');
+      const descEl = document.getElementById('weather-desc');
+      if (state.weather.ok) {
+        tempEl.textContent = `${Math.round(state.weather.temp)}°C`;
+        descEl.textContent = t.rainProb(state.weather.rain);
+      } else {
+        tempEl.textContent = '21°C';
+        descEl.textContent = state.lang === 'ar' ? 'أجواء معتدلة في القاهرة' : 'Mild Cairo weather';
+      }
+    }
+
+    function renderCategoryTabs() {
+      const container = document.getElementById('category-tabs');
+      const activePool = LISTINGS.filter(item => state.showExpired || !isExpired(item));
+      container.innerHTML = Object.entries(CATEGORY_META).map(([key, meta]) => {
+        const count = key === 'all' ? activePool.length : activePool.filter(i => i.category === key).length;
+        const active = state.category === key;
+        const cls = active
+          ? 'bg-[#1E1B2E] text-white border-[#1E1B2E]'
+          : 'bg-white text-[#1E1B2E] border-[#1E1B2E]/15 hover:bg-[#1E1B2E]/5';
+        return `
+          <button type="button" data-cat="${key}" class="cat-tab shrink-0 inline-flex items-center gap-2 px-4 py-2 rounded-full border text-xs sm:text-sm font-semibold transition cursor-pointer ${cls}">
+            <i data-lucide="${meta.icon}" class="w-4 h-4"></i>
+            <span>${meta[state.lang]}</span>
+            <span class="text-[11px] px-1.5 py-0.5 rounded-full ${active ? 'bg-white/20 text-white' : 'bg-[#1E1B2E]/10 text-[#1E1B2E]'}">${count}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderReport() {
+      const grid = document.getElementById('report-grid');
+      const picks = LISTINGS.filter(i => !isExpired(i) && i.status === 'confirmed').slice(0, 3);
+      grid.innerHTML = picks.map(item => {
+        const copy = item[state.lang];
+        const cat = CATEGORY_META[item.category];
+        return `
+          <button type="button" data-open-id="${item.id}" class="text-start rounded-xl bg-white border border-[#1E1B2E]/10 p-3.5 hover:border-[#1E1B2E]/35 transition cursor-pointer space-y-1">
+            <div class="flex items-center justify-between gap-2 text-[11px] font-bold text-emerald-800">
+              <span>${cat[state.lang]}</span>
+              <span>${I18N[state.lang].confirmedBadge}</span>
+            </div>
+            <p class="font-bold text-sm line-clamp-1">${copy.title}</p>
+            <p class="text-xs text-[#1E1B2E]/65 line-clamp-1">${copy.dateLabel}</p>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function cardMediaMarkup(item) {
+      const cat = CATEGORY_META[item.category];
+      const copy = item[state.lang];
+      if (item.image) {
+        return `
+          <div class="relative w-full aspect-[4/3] bg-[#1E1B2E] overflow-hidden">
+            <img src="${item.image}" alt="${copy.title}"
+                 class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="hidden absolute inset-0 bg-gradient-to-br ${cat.color} text-white flex-col items-center justify-center gap-2 p-4 text-center">
+              <i data-lucide="${cat.icon}" class="w-9 h-9 text-[#D9F99D]"></i>
+              <span class="text-xs font-bold opacity-85">${cat[state.lang]}</span>
+            </div>
+          </div>
+        `;
+      }
+      return `
+        <div class="relative w-full aspect-[4/3] bg-gradient-to-br ${cat.color} text-white flex flex-col items-center justify-center gap-2.5 p-6 text-center">
+          <div class="w-14 h-14 rounded-2xl bg-white/10 backdrop-blur flex items-center justify-center">
+            <i data-lucide="${cat.icon}" class="w-7 h-7 text-[#D9F99D]"></i>
+          </div>
+          <span class="text-xs font-bold tracking-wide uppercase text-white/85">${cat[state.lang]}</span>
+        </div>
+      `;
+    }
+
+    function renderCards() {
+      const t = I18N[state.lang];
+      const expiredTotal = LISTINGS.filter(isExpired).length;
+      const activeTotal = LISTINGS.length - expiredTotal;
+      document.getElementById('auto-expire-text').textContent = t.autoHideMsg(activeTotal, expiredTotal);
+
+      document.getElementById('cinema-context-bar').classList.toggle('hidden', state.category !== 'cinema');
+      document.getElementById('pharmacy-context-bar').classList.toggle('hidden', state.category !== 'pharmacies');
+
+      const q = state.search.trim().toLowerCase();
+      const now = Date.now();
+      const endOfToday = new Date();
+      endOfToday.setHours(23, 59, 59, 999);
+
+      const filtered = LISTINGS.filter(item => {
+        if (!state.showExpired && isExpired(item)) return false;
+        if (state.category !== 'all' && item.category !== state.category) return false;
+        if (state.statusFilter !== 'all' && item.status !== state.statusFilter) return false;
+        if (state.category === 'pharmacies' && state.only24h && !item.is24h) return false;
+        if (state.dateFilter === 'today') {
+          const startsBeforeEndOfToday = new Date(item.startDate).getTime() <= endOfToday.getTime();
+          if (!item.isDaily && !startsBeforeEndOfToday) return false;
+        } else if (state.dateFilter === 'upcoming') {
+          if (item.isDaily || new Date(item.startDate).getTime() <= now) return false;
+        }
+        if (q) {
+          const hay = `${item.ar.title} ${item.ar.location} ${item.ar.desc} ${item.en.title} ${item.en.location} ${item.en.desc}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const grid = document.getElementById('cards-grid');
+      const empty = document.getElementById('empty-state');
+
+      if (!filtered.length) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        lucide.createIcons();
+        return;
+      }
+
+      empty.classList.add('hidden');
+      grid.innerHTML = filtered.map(item => {
+        const copy = item[state.lang];
+        const cat = CATEGORY_META[item.category];
+        const expired = isExpired(item);
+        let statusHtml = '';
+        if (expired) {
+          statusHtml = `<span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-900">${t.expiredBadge}</span>`;
+        } else if (item.status === 'confirmed') {
+          statusHtml = `<span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#DCFCE7] text-[#14532D]">${t.confirmedBadge}</span>`;
+        } else {
+          statusHtml = `<span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900">${t.verifyBadge}</span>`;
+        }
+
+        return `
+          <article class="group rounded-2xl bg-white border border-[#1E1B2E]/10 shadow-sm hover:shadow-md transition overflow-hidden flex flex-col ${expired ? 'opacity-75' : ''}">
+            ${cardMediaMarkup(item)}
+            <div class="p-5 flex-1 flex flex-col justify-between gap-4">
+              <div class="space-y-2.5">
+                <div class="flex items-center justify-between gap-2 flex-wrap">
+                  <span class="inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#1E1B2E]/5 text-[#1E1B2E]">
+                    <i data-lucide="${cat.icon}" class="w-3.5 h-3.5"></i>
+                    ${cat[state.lang]}
+                  </span>
+                  ${statusHtml}
+                </div>
+                <h3 class="font-editorial font-bold text-lg leading-snug">${copy.title}</h3>
+                <p class="text-xs text-[#1E1B2E]/70 flex items-center gap-1.5">
+                  <i data-lucide="calendar" class="w-3.5 h-3.5 shrink-0"></i>
+                  <span>${copy.dateLabel}</span>
+                </p>
+                <p class="text-xs text-[#1E1B2E]/70 flex items-start gap-1.5">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 shrink-0 mt-0.5"></i>
+                  <span class="line-clamp-1">${copy.location}</span>
+                </p>
+                <p class="text-xs sm:text-sm text-[#1E1B2E]/80 line-clamp-2 leading-relaxed">${copy.desc}</p>
+              </div>
+              <div class="pt-2 flex items-center gap-2">
+                <button type="button" data-open-id="${item.id}"
+                        class="flex-1 px-4 py-2 rounded-full bg-[#1E1B2E] text-white text-xs font-bold hover:bg-[#2E2945] transition cursor-pointer">
+                  ${t.viewDetails}
+                </button>
+                <a href="${item.url}" target="_blank" rel="noopener noreferrer"
+                   class="px-4 py-2 rounded-full border border-[#1E1B2E]/20 text-xs font-bold hover:bg-[#1E1B2E]/5 transition">
+                  ${copy.cta}
+                </a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openModal(id) {
+      const item = LISTINGS.find(i => i.id === id);
+      if (!item) return;
+      const t = I18N[state.lang];
+      const copy = item[state.lang];
+      const cat = CATEGORY_META[item.category];
+
+      const media = document.getElementById('modal-media');
+      if (item.image) {
+        media.innerHTML = `<img src="${item.image}" alt="${copy.title}" class="w-full h-full object-cover object-top" />`;
+      } else {
+        media.innerHTML = `
+          <div class="w-full h-full bg-gradient-to-br ${cat.color} text-white flex flex-col items-center justify-center gap-3">
+            <i data-lucide="${cat.icon}" class="w-12 h-12 text-[#D9F99D]"></i>
+            <span class="text-sm font-bold">${cat[state.lang]}</span>
+          </div>
+        `;
+      }
+
+      document.getElementById('modal-cat-badge').textContent = cat[state.lang];
+      const sb = document.getElementById('modal-status-badge');
+      if (isExpired(item)) {
+        sb.textContent = t.expiredBadge;
+        sb.className = 'text-xs font-bold px-2.5 py-1 rounded-full bg-rose-100 text-rose-900';
+      } else if (item.status === 'confirmed') {
+        sb.textContent = t.confirmedBadge;
+        sb.className = 'text-xs font-bold px-2.5 py-1 rounded-full bg-[#DCFCE7] text-[#14532D]';
+      } else {
+        sb.textContent = t.verifyBadge;
+        sb.className = 'text-xs font-bold px-2.5 py-1 rounded-full bg-amber-100 text-amber-900';
+      }
+
+      document.getElementById('modal-title').textContent = copy.title;
+      document.getElementById('modal-date').textContent = copy.dateLabel;
+      document.getElementById('modal-location').textContent = copy.location;
+      document.getElementById('modal-source-text').textContent = t.sourcePrefix + copy.sourceLabel;
+      document.getElementById('modal-desc').textContent = copy.desc;
+      document.getElementById('modal-action-link').href = item.url;
+      document.getElementById('modal-action-text').textContent = copy.cta;
+
+      document.getElementById('details-modal').classList.remove('hidden');
+      lucide.createIcons();
+    }
+
+    function renderAll() {
+      renderStaticText();
+      renderCategoryTabs();
+      renderReport();
+      renderCards();
+      lucide.createIcons();
+    }
+
+    async function fetchWeather() {
+      try {
+        const res = await fetch('https://api.open-meteo.com/v1/forecast?latitude=30.0725&longitude=31.3456&current=temperature_2m&hourly=precipitation_probability&forecast_days=1&timezone=Africa%2FCairo');
+        if (!res.ok) throw new Error('Weather unavailable');
+        const data = await res.json();
+        state.weather.temp = data.current?.temperature_2m ?? 21;
+        state.weather.rain = data.hourly?.precipitation_probability?.[0] ?? 0;
+        state.weather.ok = true;
+      } catch (_) {
+        state.weather.ok = false;
+      }
+      renderWeather();
+    }
+
+    // Event bindings
+    document.getElementById('lang-toggle-top').addEventListener('click', () => setLanguage(state.lang === 'ar' ? 'en' : 'ar'));
+    document.getElementById('lang-toggle-bottom').addEventListener('click', () => setLanguage(state.lang === 'ar' ? 'en' : 'ar'));
+
+    document.getElementById('report-toggle').addEventListener('click', () => {
+      state.reportOpen = !state.reportOpen;
+      document.getElementById('report-panel').classList.toggle('hidden', !state.reportOpen);
+      document.getElementById('report-toggle').setAttribute('aria-expanded', String(state.reportOpen));
+      document.getElementById('report-chevron').style.transform = state.reportOpen ? 'rotate(180deg)' : 'rotate(0deg)';
+      document.getElementById('report-btn-text').textContent = state.reportOpen ? I18N[state.lang].reportClose : I18N[state.lang].reportOpen;
+    });
+
+    document.querySelectorAll('.quick-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.category = btn.dataset.quickCat;
+        renderAll();
+        document.getElementById('explore-section').scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    document.getElementById('category-tabs').addEventListener('click', (e) => {
+      const btn = e.target.closest('.cat-tab');
+      if (!btn) return;
+      state.category = btn.dataset.cat;
+      renderAll();
+    });
+
+    document.getElementById('search-input').addEventListener('input', (e) => {
+      state.search = e.target.value;
+      renderCards();
+      lucide.createIcons();
+    });
+
+    document.getElementById('date-filter').addEventListener('change', (e) => {
+      state.dateFilter = e.target.value;
+      renderCards();
+      lucide.createIcons();
+    });
+
+    document.getElementById('status-filter').addEventListener('change', (e) => {
+      state.statusFilter = e.target.value;
+      renderCards();
+      lucide.createIcons();
+    });
+
+    document.getElementById('show-expired-toggle').addEventListener('change', (e) => {
+      state.showExpired = e.target.checked;
+      renderAll();
+    });
+
+    document.getElementById('pharmacy-24h-toggle').addEventListener('change', (e) => {
+      state.only24h = e.target.checked;
+      renderCards();
+      lucide.createIcons();
+    });
+
+    document.getElementById('reset-filters').addEventListener('click', () => {
+      state.category = 'all';
+      state.search = '';
+      state.dateFilter = 'all';
+      state.statusFilter = 'all';
+      state.showExpired = false;
+      state.only24h = false;
+      document.getElementById('search-input').value = '';
+      document.getElementById('date-filter').value = 'all';
+      document.getElementById('status-filter').value = 'all';
+      document.getElementById('show-expired-toggle').checked = false;
+      document.getElementById('pharmacy-24h-toggle').checked = false;
+      renderAll();
+    });
+
+    document.addEventListener('click', (e) => {
+      const trigger = e.target.closest('[data-open-id]');
+      if (trigger) openModal(trigger.dataset.openId);
+    });
+
+    document.getElementById('modal-close').addEventListener('click', () => {
+      document.getElementById('details-modal').classList.add('hidden');
+    });
+
+    document.getElementById('details-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'details-modal') {
+        document.getElementById('details-modal').classList.add('hidden');
+      }
+    });
+
+    // Init
+    try {
+      const saved = localStorage.getItem('cairo_guide_lang');
+      if (saved === 'en' || saved === 'ar') state.lang = saved;
+    } catch (_) {}
+    setLanguage(state.lang);
+    fetchWeather();
+  </script>
+</body>
+</html>

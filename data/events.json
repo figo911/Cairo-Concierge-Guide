@@ -1,0 +1,60 @@
+{
+  "lastUpdated": "2026-12-03T08:49:00+02:00",
+  "expiredArchivedCount": 1,
+  "listings": [
+    {
+      "id": "amr-diab-manara",
+      "category": "concerts",
+      "status": "confirmed",
+      "isDaily": false,
+      "is24h": false,
+      "startDate": "2026-12-03T17:30:00+02:00",
+      "endDate": "2026-12-03T23:59:00+02:00",
+      "image": "./assets/concerts.jpg",
+      "url": "https://amrdiab.net/event/amr-diab-in-cairo-8/",
+      "ar": {
+        "title": "حفل عمرو دياب في المنارة",
+        "dateLabel": "الخميس 3 ديسمبر 2026 • 5:30 مساءً",
+        "location": "ساحة المنارة أرينا، القاهرة",
+        "desc": "حفل غنائي مباشر للنجم عمرو دياب. التذاكر متاحة بدءاً من 1,100 جنيه.",
+        "cta": "حجز التذاكر",
+        "sourceLabel": "الموقع الرسمي لعمرو دياب"
+      },
+      "en": {
+        "title": "Amr Diab Live in Cairo",
+        "dateLabel": "Thu, 3 Dec 2026 • 5:30 PM",
+        "location": "Al Manara Arena, Cairo",
+        "desc": "Live concert by Amr Diab at Al Manara Arena. Tickets from EGP 1,100.",
+        "cta": "Book tickets",
+        "sourceLabel": "Official Amr Diab Events"
+      }
+    },
+    {
+      "id": "symphonic-gem",
+      "category": "concerts",
+      "status": "confirmed",
+      "isDaily": false,
+      "is24h": false,
+      "startDate": "2026-12-11T21:00:00+02:00",
+      "endDate": "2026-12-11T23:30:00+02:00",
+      "image": "./assets/landmarks.jpg",
+      "url": "https://calendar.scoopempire.com/events/cairo/the-greatest-hits-symphonic-at-the-grand-egyptian-museum/",
+      "ar": {
+        "title": "أمسية أعظم الأغاني السيمفونية بالمتحف الكبير",
+        "dateLabel": "الجمعة 11 ديسمبر 2026 • 9:00 – 11:30 مساءً",
+        "location": "المتحف المصري الكبير، الجيزة",
+        "desc": "حفل سيمفوني بمشاركة شيرين أحمد وجالا الحديدي وقيادة المايسترو نادر عباسي.",
+        "cta": "تفاصيل التذاكر",
+        "sourceLabel": "Scoop Calendar Cairo"
+      },
+      "en": {
+        "title": "The Greatest Hits Symphonic",
+        "dateLabel": "Fri, 11 Dec 2026 • 9:00 PM – 11:30 PM",
+        "location": "The Grand Egyptian Museum, Giza",
+        "desc": "Symphonic concert featuring Shereen Ahmed, Gala El Hadidi, and conductor Nader Abbassi.",
+        "cta": "Get tickets",
+        "sourceLabel": "Scoop Calendar Cairo"
+      }
+    }
+  ]
+}
